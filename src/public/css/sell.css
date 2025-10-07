@@ -1,0 +1,198 @@
+.sell-form {
+    text-align: center
+}
+
+.sell-form h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.select-image{
+position: relative;
+    width: 600px;
+    height: 200px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+.image-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.select-bottom {
+    position: absolute;
+    top: 40%;
+    left: 40%;
+    display: inline-block;
+    padding: 6px 12px;
+    background-color: transparent;
+    color: #ff5555;
+    border: 2px solid #ff5555;
+    border-radius: 6px;
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.section-title {
+    max-width: 400px;
+    width: 90%;
+    margin: 40px auto 20px;
+    text-align: left;
+}
+
+.border {
+    border-bottom: 4px solid #ccc;
+    margin-bottom: 40px;
+    max-width: 400px;
+    width: 90%;
+    margin: 5px auto 30px;
+    box-sizing: border-box;
+}
+
+
+.form__group {
+    max-width: 400px;
+    width: 90%;
+    margin: 0 auto 20px;
+    text-align: left;
+    margin-top: 40px;
+}
+
+.form__group-title {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.form__input--text input {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+.form__input--text textarea {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    font-size: 16px;
+    resize: vertical;
+    min-height: 120px;
+}
+
+.form__error {
+    font-size: 13px;
+    margin-top: 4px;
+    text-align: left;
+    color: red;
+}
+
+.category-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+.category-option {
+    display: inline-block;
+    padding: 8px 20px;
+    border: 2px solid #ff5555;
+    border-radius: 20px;
+    color: #ff5555;
+    background-color: transparent;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s;
+}
+
+input[type="checkbox"]:checked+.category-option {
+    background-color: #ff5555;
+    color: #fff;
+}
+
+.custom-select {
+    width: 680px;
+    padding: 10px 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    color: #333;
+    background-color: #fff;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url("data:image/svg+xml;utf8,<svg fill='black' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 16px;
+    cursor: pointer;
+}
+
+.custom-select optgroup,
+.custom-select option {
+    background: #000;
+    color: #fff;
+}
+
+.custom-select option:checked {
+    background: #1E90FF;
+    color: #fff;
+    padding-left: 24px;
+    background-image: url("data:image/svg+xml;utf8,<svg fill='white' xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24'><path d='M20.285 2.857l-11.999 12-5.714-5.715 2.143-2.143 3.571 3.572 9.857-9.857z'/></svg>");
+    background-repeat: no-repeat;
+    background-position: 4px center;
+}
+
+.price-input {
+    position: relative;
+}
+
+.price-input input {
+    padding-left: 24px;
+}
+
+.price-input::before {
+    content: "￥";
+    position: absolute;
+    left: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #333;
+    font-size: 16px;
+}
+
+.form__button {
+    margin-top: 100px;
+    margin-bottom: 50px;
+}
+
+.form__button-submit {
+    background-color: #ff5555;
+    color: #fff;
+    border: none;
+    padding: 12px 0;
+    width: 100%;
+    max-width: 400px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.form__error {
+    font-size: 13px;
+    margin-top: 4px;
+    text-align: left;
+    color: red !important;
+}

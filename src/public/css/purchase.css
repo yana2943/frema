@@ -1,0 +1,156 @@
+.content {
+    display: flex;
+    gap: 30px;
+}
+
+.left-content {
+    flex: 2;
+}
+
+.right-content {
+    flex: 1;
+}
+
+.content-first {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 100px;
+}
+
+.item-image img {
+    width: 200px;
+    height: 200px;
+    margin-left: 50px;
+}
+
+.item-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.item-name {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 8px;
+    margin-left: 40px;
+}
+
+.price {
+    font-size: 1.5rem;
+    margin-left: 40px;
+}
+
+.price .price-number {
+    font-size: 2rem;
+}
+
+.border {
+    border-bottom: 4px solid #ccc;
+    margin-top: 50px;
+    margin-bottom: 30px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.payment-select_title {
+    margin-left: 70px;
+    margin-bottom: 30px;
+}
+
+.custom-select {
+    width: 280px;
+    margin-left: 100px;
+    padding: 10px 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    color: #333;
+    background-color: #fff;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url("data:image/svg+xml;utf8,<svg fill='black' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 16px;
+    cursor: pointer;
+}
+
+.custom-select optgroup,
+.custom-select option {
+    background: #000;
+    color: #fff;
+}
+
+.custom-select option:checked {
+    background: #1E90FF;
+    color: #fff;
+    padding-left: 24px;
+    background-image: url("data:image/svg+xml;utf8,<svg fill='white' xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24'><path d='M20.285 2.857l-11.999 12-5.714-5.715 2.143-2.143 3.571 3.572 9.857-9.857z'/></svg>");
+    background-repeat: no-repeat;
+    background-position: 4px center;
+}
+
+.address-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 50px;
+}
+.address-title {
+    margin-left: 70px;
+        margin-bottom: 30px;
+}
+
+.address p {
+    margin-left: 100px;
+    font-weight: bold;
+}
+
+.right-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    margin-top: 50px;
+}
+
+.info-box {
+    width: 400px;
+    height: 150px;
+    border: 1px solid #000;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+    box-sizing: border-box;
+}
+
+.price-strong {
+    font-size: 1.5rem;
+}
+
+.method-strong {
+    font-size: 1.5rem;
+}
+
+.form__button-submit {
+    background-color: #ff5555;
+        color: #fff;
+        border: none;
+        padding: 12px 0;
+        margin-top: 40px;
+        width: 400px;
+        font-size: 16px;
+        font-weight: bold;
+        border-radius: 6px;
+        cursor: pointer;
+}
+
+.form__error {
+    font-size: 13px;
+    margin-top: 4px;
+    margin-left: 100px;
+    color: red !important;
+}

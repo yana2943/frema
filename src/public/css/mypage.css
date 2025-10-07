@@ -1,0 +1,102 @@
+.profile-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.profile-header_image img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    background-color: #ccc;
+}
+
+.profile-header_info {
+    display: flex;
+    align-items: center;
+    gap: 400px;
+}
+
+.profile-header_info h2 {
+    margin: 0;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.profile-header_info a {
+    display: inline-block;
+    padding: 6px 12px;
+    background-color: transparent;
+    color: #ff5555;
+    border: 2px solid #ff5555;
+    border-radius: 6px;
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.tabs {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 50px 0 20px 100px;
+}
+
+.tabs li {
+    margin: 0;
+}
+
+.tabs li a {
+    display: inline-block;
+    padding: 8px 16px;
+    text-decoration: none;
+    color: #555;
+    border-bottom: 2px solid transparent;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.tabs li.active a {
+    color: #ff5555;
+    border-bottom: none;
+}
+
+.border {
+    border-bottom: 4px solid #ccc;
+    margin-bottom: 40px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.tab-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: flex-start;
+}
+
+.item-card {
+    width: calc(25% - 15px);
+    box-sizing: border-box;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.item-card img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    margin: 0 auto;
+}
+
+.item-card p {
+    margin-top: 8px;
+    font-weight: bold;
+    text-align: left;
+    padding-left: 40px;
+}

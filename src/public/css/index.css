@@ -1,0 +1,83 @@
+.nav-tabs {
+    display: flex;
+    margin: 20px 20px 0;
+    list-style: none;
+}
+
+.nav-item {
+    margin-right: 10px;
+}
+
+.nav-link {
+    display: inline-block;
+        padding: 8px 16px;
+        text-decoration: none;
+        color: #555;
+        border-bottom: 2px solid transparent;
+        font-size: 20px;
+        font-weight: bold;
+}
+
+.nav-link.active {
+    color: #ff5555;
+    border-bottom: none;
+}
+
+.border {
+    border-bottom: 4px solid #ccc;
+    margin-bottom: 40px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.item-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: flex-start;
+}
+
+.item-card {
+    width: calc(25% - 15px);
+    box-sizing: border-box;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.item-card img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    margin: 0 auto;
+}
+
+.item-card p {
+    margin-top: 8px;
+    font-weight: bold;
+    text-align: left;
+    padding-left: 40px;
+}
+
+.item-image-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.item-image-wrapper img {
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.sold-label {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: rgba(255, 0, 0, 0.8);
+    color: #fff;
+    font-weight: bold;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 20px;
+    text-transform: none;
+    pointer-events: none;
+}

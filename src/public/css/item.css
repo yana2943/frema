@@ -1,0 +1,217 @@
+.item-detail {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    margin-top: 50px;
+}
+
+.item-detail__left {
+    flex: 0 0 800px;
+}
+
+.item-detail__left img {
+    width: 600px;
+    height: 600px;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-left: 50px;
+}
+
+.item-detail__right {
+    flex: 1;
+}
+
+.item-detail__price {
+    font-size: 1rem;
+}
+
+.item-detail__price .price-number {
+    font-size: 2rem;
+}
+
+.icon-count {
+    display: flex;
+}
+
+.item-evaluation {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.like-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    font-size: 22px;
+    width: 22px;
+    height: 22px;
+    line-height: 1;
+}
+
+.like-button .like-count {
+    font-size: 10px;
+    margin-top: 2px;
+    color: #333;
+}
+
+.comment-summary {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.comment-summary .comment-icon {
+    width: 22px;
+    height: 22px;
+    margin-bottom: 2px;
+}
+
+.comment-summary #comment-count {
+    font-size: 10px;
+}
+
+.like-button,
+.comment-summary {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+.item-purchase {
+    margin-top: 20px;
+}
+
+.item-purchase__button {
+    display: inline-block;
+    background-color: #ff5555;
+    color: #fff;
+    text-decoration: none;
+    border: none;
+    padding: 12px 0;
+    width: 100%;
+    max-width: 400px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.item-description {
+    margin-top: 30px;
+}
+
+.item-information__title {
+    margin-top: 30px;
+}
+
+.item-information dl {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    row-gap: 8px;
+}
+
+.item-information dt {
+    font-weight: bold;
+}
+
+.item-information dd {
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 400px;
+    gap: 6px;
+}
+
+.category-tag {
+    display: inline-block;
+    background-color: #e0e0e0;
+    color: #333;
+    padding: 4px 12px;
+    margin: 4px 4px 0 0;
+    border-radius: 9999px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.comment-area {
+    margin-top: 30px;
+}
+
+.comment-list .comment {
+    margin-bottom: 12px;
+}
+
+.comment-user {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+
+.comment-user__image {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.comment-body {
+    background-color: #e0e0e0;
+    padding: 1px 10px;
+    border-radius: 5px;
+    width: 100%;
+    box-sizing: border-box;
+    max-width: 400px;
+}
+
+.comment-title {
+    margin-top: 30px;
+}
+
+#comment-input {
+    width: 100%;
+    max-width: 400px;
+    height: 120px;
+    padding: 8px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    resize: vertical;
+    box-sizing: border-box;
+}
+
+.comment-submit {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.comment-submit__button {
+    display: inline-block;
+    background-color: #ff5555;
+    color: #fff;
+    text-decoration: none;
+    border: none;
+    padding: 12px 0;
+    width: 100%;
+    max-width: 400px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.form__error {
+    font-size: 13px;
+    margin-top: 4px;
+    text-align: left;
+    color: red;
+}

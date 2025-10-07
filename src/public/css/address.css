@@ -1,0 +1,54 @@
+.address-edit__content {
+    text-align: center;
+}
+
+.address-edit__title {
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+
+.form__group {
+    max-width: 400px;
+    width: 90%;
+    margin: 0 auto 20px;
+    text-align: left;
+}
+
+.from__group-title {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.form__input--text input {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+.form__error {
+    font-size: 13px;
+    margin-top: 4px;
+    text-align: left;
+    color: red !important;
+}
+
+.form__button {
+    margin-top: 60px;
+}
+
+.form__button-submit {
+    background-color: #ff5555;
+    color: #fff;
+    border: none;
+    padding: 12px 0;
+    width: 100%;
+    max-width: 400px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+}
